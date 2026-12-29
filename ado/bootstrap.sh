@@ -3,7 +3,7 @@
 # Script to bootstrap Azure DevOps project using Terraform
 # Usage: ./bootstrap.sh --ado-token <token>
 
-set -e  # Exit on any error
+set -e  # Exit on any error67
 
 # Check if running in GitHub Codespaces
 if [ -z "$CODESPACES" ] && [ -z "$CODESPACE_NAME" ]; then
